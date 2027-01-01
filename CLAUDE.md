@@ -20,7 +20,7 @@ installiert ist, und nicht eine ältere Kopie aus einem Chat. Sonst fehlt die Up
 | ChartPilot | `chartpilot` | `signalbot.py` auf dem Desktop | Python, eine Datei |
 | Lumen Admin Panel | `lumen-admin` | `Documents\LumenTV\Cast\lumen_admin.pyw` | Python, eine Datei |
 | Lüfter Studio | `luefter-studio` | `Luefter Studio\LuefterStudio.exe` | über Diddy's Brain |
-| LED Studio (früher Tastatur Studio) | `led-studio` | `LED Studio\LEDStudio.exe` | über Diddy's Brain |
+| LED Studio (früher Tastatur Studio) | `led-studio` | `LED Studio\LEDStudio.exe` | über Diddy's Brain, dazu eigener Update-Knopf ab 3.0 (`Neu.cs`) |
 | Diddyfy | `diddyfy` | `Diddyfy\Diddyfy.exe` | über Diddy's Brain |
 | Arbeitslosen Admin | `arbeitslosen-admin` | `Arbeitslosen Admin\Arbeitslosen Admin.exe` | über Diddy's Brain |
 | Server-Baukasten | `server-baukasten` | `Server-Baukasten\Server-Baukasten.exe` auf dem Desktop | über Diddy's Brain |
