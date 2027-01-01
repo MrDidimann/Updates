@@ -20,6 +20,7 @@ installiert ist, und nicht eine ältere Kopie aus einem Chat. Sonst fehlt die Up
 | ChartPilot | `chartpilot` | `signalbot.py` auf dem Desktop | Python, eine Datei |
 | Lumen Admin Panel | `lumen-admin` | `Documents\LumenTV\Cast\lumen_admin.pyw` | Python, eine Datei |
 | Lüfter Studio | `luefter-studio` | `Luefter Studio\LuefterStudio.exe` | über Diddy's Brain |
+| LED Studio (früher Tastatur Studio) | `led-studio` | `LED Studio\LEDStudio.exe` | über Diddy's Brain |
 | Diddyfy | `diddyfy` | `Diddyfy\Diddyfy.exe` | über Diddy's Brain |
 | Arbeitslosen Admin | `arbeitslosen-admin` | `Arbeitslosen Admin\Arbeitslosen Admin.exe` | über Diddy's Brain |
 | Server-Baukasten | `server-baukasten` | `Server-Baukasten\Server-Baukasten.exe` auf dem Desktop | über Diddy's Brain |
@@ -45,6 +46,14 @@ Apps-Seite und tauscht das Programm auf Klick aus. Wer eine dieser `.exe` von Ha
    python3 werkzeug/freigeben.py chartpilot 1.2.0 --ordner /pfad --dateien signalbot.py --neu "…"
    python3 werkzeug/freigeben.py diddyfy 1.9.0 --ordner /pfad --exe Diddyfy.exe --neu "…"
    ```
+
+   Für Apps „über Diddy's Brain“ geht das auch direkt auf dem PC, ohne dass der Schlüssel ihn verlässt (braucht nur Node):
+
+   ```
+   node werkzeug/freigeben.js led-studio 2.1.0 --ordner "…\LED Studio" --exe LEDStudio.exe --name "LED Studio" --dateien LIESMICH.txt --ziel …\frei --neu "…"
+   ```
+
+   `--neue-app` legt beim ersten Mal den Schlüssel der App an.
 
    `--neu` sind kurze Sätze auf Deutsch, die der Nutzer in der App liest. `--weg` löscht Dateien, die es nicht mehr gibt.
    Ordner `Daten` und `data` gehören nie in ein Paket, das Programm lehnt sie ab.
